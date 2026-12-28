@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yashfinds | Little Things, Found</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  background: #eee8df;
+  color: #45382f;
+  font-family: 'DM Sans', sans-serif;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 8%;
+  border-bottom: 1px solid #d8cbbd;
+}
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+}
+nav a {
+  color: #665448;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 12px;
+}
+.hero {
+  text-align: center;
+  padding: 90px 20px 65px;
+}
+.tag {
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(38px, 7vw, 70px);
+  font-weight: 500;
+  line-height: 1.15;
+  margin: 22px auto;
+  max-width: 750px;
+}
+.hero p {
+  color: #817165;
+  font-size: 14px;
+}
+.gallery {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 35px;
+  padding: 20px 8% 80px;
+}
+.polaroid {
+  background: #fffdf8;
+  padding: 12px 12px 35px;
+  width: min(260px, 80vw);
+  box-shadow: 0 8px 25px #9b887633;
+  transform: rotate(-3deg);
+}
+.polaroid:nth-child(2) {
+  transform: rotate(4deg);
+}
+.photo {
+  height: 220px;
+  background: #d8c8b6;
+  display: grid;
+  place-items: center;
+  color: #79695b;
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+}
+.polaroid p {
+  text-align: center;
+  margin-top: 15px;
+  font-family: 'Playfair Display', serif;
+}
+section {
+  padding: 65px 10%;
+}
+h2 {
+  font: 500 34px 'Playfair Display', serif;
+  margin-bottom: 20px;
+}
+.about {
+  max-width: 650px;
+  margin: auto;
+  text-align: center;
+  line-height: 1.9;
+  color: #746357;
+}
+.collections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin-top: 30px;
+}
+.collection {
+  border: 1px solid #cdbdad;
+  padding: 30px 18px;
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+}
+footer {
+  text-align: center;
+  padding: 35px;
+  border-top: 1px solid #d8cbbd;
+  font-size: 12px;
+  color: #817165;
+}
+footer a {
+  color: #665448;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Yashfinds.</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#connect">Connect</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="tag">A little corner of the internet</div>
+  <h1>Little things,<br>found along the way.</h1>
+  <p>Collecting moments, ideas and everything in between.</p>
+</div>
+
+<div class="gallery" id="gallery">
+  <div class="polaroid">
+    <div class="photo">Your favourite moment</div>
+    <p>Somewhere in time.</p>
+  </div>
+  <div class="polaroid">
+    <div class="photo">A little inspiration</div>
+    <p>Things worth keeping.</p>
+  </div>
+</div>
+
+<section id="about">
+  <div class="about">
+    <h2>About this space</h2>
+    <p>
+      A collection of things I find interesting —
+      sketches, inspiration, little memories and ideas.
+      A personal space to create, explore and keep discovering.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>My collections</h2>
+  <div class="collections">
+    <div class="collection">✦ Sketchbook</div>
+    <div class="collection">✧ Frames</div>
+    <div class="collection">♡ Journal</div>
+  </div>
+</section>
+
+<footer id="connect">
+  <p>Find me around the internet</p>
+  <p style="margin-top:12px">
+    <a href="https://www.pinterest.com/">Pinterest</a> ·
+    <a href="https://www.instagram.com/">Instagram</a>
+  </p>
+  <p style="margin-top:20px">© 2026 Yashfinds</p>
+</footer>
+
+</body>
+</html>
